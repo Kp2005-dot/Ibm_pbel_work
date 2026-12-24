@@ -1,0 +1,4 @@
+curl -X POST -u "apikey:sln4jX8lMFWk15lTqTbimAKWbYHZYnX3uge_wyOUkB4J" \
+--header "Content-Type: audio/flac" \
+--data-binary @"C:\Users\Kavya Pandey\Downloads\audio-file.flac" \
+"https://api.au-syd.speech-to-text.watson.cloud.ibm.com/instances/6e9fc793-43f2-4765-8f9c-f28f3e48f49b/v1/recognize"
