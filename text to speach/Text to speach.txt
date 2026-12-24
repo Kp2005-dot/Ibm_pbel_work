@@ -1,0 +1,6 @@
+curl -X POST -u "apikey:HOBDbRq1q3mle-_zS5cLtY0BAgUc7uDVuX1Dcot5aRKW" \
+--header "Content-Type: application/json" \
+--header "Accept: audio/wav" \
+--data "{\"text\":\"hello My Name Is Kavya Pandey\"}" \
+--output hello_world.wav \
+"https://api.au-syd.text-to-speech.watson.cloud.ibm.com/instances/fad4e72b-936b-475f-930f-85ff139cce99/v1/synthesize?voice=en-US_MichaelV3Voice"
